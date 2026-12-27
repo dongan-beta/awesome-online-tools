@@ -4563,6 +4563,14 @@
     "featured": false
   },
   {
+    "name": "InvoiceVan House Cleaning Cost Calculator",
+    "url": "https://invoicevan.com/house-cleaning-cost-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate a cleaning price range by home size, visit type and extras such as cleaning inside the fridge.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,

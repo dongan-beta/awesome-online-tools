@@ -1195,6 +1195,30 @@
     "featured": false
   },
   {
+    "name": "LocalTieout",
+    "url": "https://wubiaoqing.github.io/localtieout/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Convert bank and credit-card statement PDFs to CSV in your browser, checking running balances; Excel, QBO and OFX exports are paid.",
+    "featured": false
+  },
+  {
+    "name": "Mapline Ops Parcel DIM-Weight Auditor",
+    "url": "https://maplineops-parcel-auditor.pages.dev/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Audit UPS, FedEx, USPS, ShipStation and Pirate Ship invoice CSVs in the browser for dimensional-weight adjustments, surcharge spikes and duplicate charges.",
+    "featured": false
+  },
+  {
+    "name": "Marketplace Fee Calculator",
+    "url": "https://fasttikmp3.com/tools/marketplace-fee-calculator",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Calculate Amazon marketplace net payout, profit and break-even price from sale price, referral percentage, FBA fee and product cost.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1352,6 +1376,14 @@
     "category": "AI Tools",
     "pricing": "Freemium",
     "description": "Chinese-language directory of thirty-seven WorkBuddy skills with search, scene, source and rating filters, plus installation notes and source links.",
+    "featured": false
+  },
+  {
+    "name": "AI Hairstyle Changer",
+    "url": "https://hairstyleaichanger.com/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Analyze face shape and preview hairstyles and colors on a selfie; diagnosis is free, try-ons use sign-in credits and paid packs.",
     "featured": false
   },
   {
@@ -1633,6 +1665,14 @@
     "category": "Writing Tools",
     "pricing": "Free",
     "description": "Free full-name generator from real SSA 1880-2025 baby-name data and Census 2020 surnames, by era, style, meaning, origin and letter.",
+    "featured": false
+  },
+  {
+    "name": "Bold Text Generator",
+    "url": "https://huain12.github.io/bold-text-generator/",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Convert plain text into bold and 25 other Unicode styles, preview them live, then copy and paste anywhere online.",
     "featured": false
   },
   {
@@ -1972,6 +2012,14 @@
     "featured": false
   },
   {
+    "name": "CSV to Table",
+    "url": "https://csvtotable.org/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Converts CSV text or files into a sortable, searchable table in the browser, with export to HTML, Excel, Markdown and JSON.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -2268,6 +2316,30 @@
     "category": "PDF Tools",
     "pricing": "Free",
     "description": "Free browser-local PDF tool to merge files, delete, rotate and reorder pages, print results and export pages as PNG or JPEG images.",
+    "featured": false
+  },
+  {
+    "name": "PDF Smart Kit",
+    "url": "https://pdfsmartkit.org/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Browser-based suite of 36 PDF tools for organizing, converting, editing and securing files, with no signup, uploads or watermarks.",
+    "featured": false
+  },
+  {
+    "name": "LabelPDF",
+    "url": "https://labelpdf.app/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Create millimeter-accurate vector PDF labels, Avery-compatible sheets, 4x6 thermal shipping labels, Excel batch mailers, and Amazon FNSKU barcodes locally with zero login.",
+    "featured": false
+  },
+  {
+    "name": "ZeePDF",
+    "url": "https://pdf.zeeconvert.com/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Merge, split, sign, compress and convert PDF files in the browser, or increase a small PDF to a chosen size.",
     "featured": false
   },
   {
@@ -2865,6 +2937,22 @@
     "featured": false
   },
   {
+    "name": "Gumivoo (DleCentral)",
+    "url": "https://dlecentral.com/play/gumivoo",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Play a daily or practice spatial puzzle: slice a jelly shape into two pieces and slide them into a perfect square, no account.",
+    "featured": false
+  },
+  {
+    "name": "GamesHaven",
+    "url": "https://www.getgameshaven.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Play three free browser arcade games, a space shooter, mountain climbing game and island adventure, with no download or account required.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -3311,6 +3399,38 @@
     "category": "Design Tools",
     "pricing": "Free",
     "description": "Create a handwritten-style signature online, customize its color and size, then download it as a PNG image.",
+    "featured": false
+  },
+  {
+    "name": "Birthday Card Maker",
+    "url": "https://huain12.github.io/birthday-card-maker/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Create personalized birthday and congratulations cards with a name, message and photo, then download or share them for free.",
+    "featured": false
+  },
+  {
+    "name": "Holy Memory Christmas Cards",
+    "url": "https://holy-memory.com/wishes",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Free browser tool that makes animated Christmas cards with Bible verses, a wax-sealed envelope, and share links, with no signup.",
+    "featured": false
+  },
+  {
+    "name": "Virtual Chapel Daily Bible Verse Card Maker",
+    "url": "https://virtualchapel.org/tools/daily-bible-verse-card/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Creates shareable daily Bible verse and morning prayer cards as PNG or printable PDF in story and square formats, without login.",
+    "featured": false
+  },
+  {
+    "name": "E-Card Maker",
+    "url": "https://huain12.github.io/ecard-maker/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Create animated greeting cards in your browser from templates for birthdays, weddings, anniversaries and festivals, then download or share them.",
     "featured": false
   },
   {
@@ -4675,6 +4795,54 @@
     "featured": false
   },
   {
+    "name": "GravCalc",
+    "url": "https://gravcalc.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free cubic yard calculator for gravel, concrete, mulch, topsoil and sand, estimating volume, weight, bags and material cost.",
+    "featured": false
+  },
+  {
+    "name": "Pay-Per-Lead Calculator",
+    "url": "https://aivideoleads.com/tools/lead-economics-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free calculator for home-services contractors to model cost per lead, bad-lead rate, close rate and revenue per lead before buying leads.",
+    "featured": false
+  },
+  {
+    "name": "Vedic vs. Western Birth Chart Converter",
+    "url": "https://kalimathastrology.com/vedic-vs-western-birth-chart/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compares Vedic Lahiri sidereal and Western tropical birth-chart planetary positions side by side from birth date, time and place, without login.",
+    "featured": false
+  },
+  {
+    "name": "Calcfluence",
+    "url": "https://calcfluence.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free calculators estimating YouTube, Instagram and TikTok creator earnings from published rate ranges, with instant results and no sign-up required.",
+    "featured": false
+  },
+  {
+    "name": "Sumbelo",
+    "url": "https://sumbelo.es",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free Spanish calculators for net salary, unemployment, mortgages, taxes, health and everyday costs, with instant results and no sign-up.",
+    "featured": false
+  },
+  {
+    "name": "HouseHaven",
+    "url": "https://www.gethousehaven.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free home improvement calculators for roofing, flooring, concrete, paint, landscaping and renovation projects, usable in the browser without signing up.",
+    "featured": false
+  },
+  {
     "name": "InvoiceVan House Cleaning Cost Calculator",
     "url": "https://invoicevan.com/house-cleaning-cost-calculator",
     "category": "Calculator Tools",
@@ -5226,6 +5394,14 @@
     "featured": false
   },
   {
+    "name": "Enfect Bulk URL Checker",
+    "url": "https://www.enfect.com/url-tools/bulk-checker",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "description": "Check HTTP status codes and response times for lists of URLs, find broken links, and export results to CSV without signup.",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
@@ -5311,6 +5487,14 @@
     "category": "Audio Tools",
     "pricing": "Free",
     "description": "Play browser-synthesized Web Audio soundboard presets, customize a pad board, and export WAV clips locally without installing anything.",
+    "featured": false
+  },
+  {
+    "name": "Fix My Speaker",
+    "url": "https://huain12.github.io/fix-my-speaker/",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Play speaker cleaning, water eject, stereo, bass, sweep and tone generator sounds free in your browser, with no sign-up required.",
     "featured": false
   },
   {
@@ -5602,6 +5786,38 @@
     "featured": false
   },
   {
+    "name": "Handwriting Slant Tool",
+    "url": "https://handwritingpersonalitytest.online/tools/slant",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Measure handwriting slant by aligning a guide with a downstroke in your photo, reading the angle in degrees without uploading.",
+    "featured": false
+  },
+  {
+    "name": "Nofuzz",
+    "url": "https://nofuzztools.com/en",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free browser tools that merge and sign PDFs, create QR codes, convert images and run quick calculations, with no account needed.",
+    "featured": false
+  },
+  {
+    "name": "KI-Lebenslauf ATS-Check",
+    "url": "https://ki-lebenslauf.de/ats-check/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free German-language resume checker that shows the text and reading order an applicant tracking system extracts from your PDF, without account or subscription.",
+    "featured": false
+  },
+  {
+    "name": "GridFix",
+    "url": "https://gridfix.site",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free browser tools for fixing spreadsheet and CSV data, resizing and converting images, and merging, splitting or compressing PDF files.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
@@ -5847,6 +6063,22 @@
     "category": "Image Tools",
     "pricing": "Free",
     "description": "Free browser-based hub of 60 image and design tools, including background removal, photo effects, SVG conversion and social image makers, with no signup.",
+    "featured": false
+  },
+  {
+    "name": "ThumbGlance",
+    "url": "https://thumbglance.com/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Preview a local YouTube thumbnail in six layouts, compare two video cards, check crops and readability, and export a preview sheet.",
+    "featured": false
+  },
+  {
+    "name": "ZeeResizer",
+    "url": "https://resizer.zeeconvert.com/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Resize JPG, PNG and WebP photos in the browser by pixels, centimetres, millimetres or inches, or to a target file size.",
     "featured": false
   },
   {

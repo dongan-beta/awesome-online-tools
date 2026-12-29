@@ -97,6 +97,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [PicCalc](https://piccalc.com/) — Free image tools that run in your browser to convert formats, resize, compress and create ICO files locally without uploading your photos. _Free_
 - [XGC Image Compressor](https://xgc.ai/tools/image-compressor/) — Compress JPG, PNG and WebP images to a target size such as 200 KB or 1 MB in the browser, with no upload or sign-in. _Free_
 - [Pixel Tools Hub](https://huain12.github.io/pixel-tools/) — Free browser-based hub of 60 image and design tools, including background removal, photo effects, SVG conversion and social image makers, with no signup. _Free_
+- [ThumbGlance](https://thumbglance.com/) — Preview a local YouTube thumbnail in six layouts, compare two video cards, check crops and readability, and export a preview sheet. _Free_
+- [ZeeResizer](https://resizer.zeeconvert.com/) — Resize JPG, PNG and WebP photos in the browser by pixels, centimetres, millimetres or inches, or to a target file size. _Free_
 
 ### Finance Tools
 
@@ -225,6 +227,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [BA II Plus TVM Calculator](https://baiiplus.org/tvm-calculator/) — Solve for N, I/Y, PV, PMT or FV using BA II Plus conventions, with matching keystroke steps generated from your inputs. _Free_
 - [UK Self-Employed Income and Expenses Tool](https://traqxsoftware.com/self-employed-income-and-expenses-spreadsheet) — Add up UK self-employed sales and costs under HMRC headings, with matching SA103S box numbers and CSV download. Runs in the browser. _Freemium_
 - [UK Rental Income and Expenses Tool](https://traqxsoftware.com/rental-income-and-expenses-spreadsheet) — Add up a UK landlord's rent and costs under HMRC headings, with matching SA105 box numbers and CSV download. Runs in the browser. _Freemium_
+- [LocalTieout](https://wubiaoqing.github.io/localtieout/) — Convert bank and credit-card statement PDFs to CSV in your browser, checking running balances; Excel, QBO and OFX exports are paid. _Freemium_
+- [Mapline Ops Parcel DIM-Weight Auditor](https://maplineops-parcel-auditor.pages.dev/) — Audit UPS, FedEx, USPS, ShipStation and Pirate Ship invoice CSVs in the browser for dimensional-weight adjustments, surcharge spikes and duplicate charges. _Freemium_
+- [Marketplace Fee Calculator](https://fasttikmp3.com/tools/marketplace-fee-calculator) — Calculate Amazon marketplace net payout, profit and break-even price from sale price, referral percentage, FBA fee and product cost. _Free_
 
 ### Developer Tools
 
@@ -271,6 +276,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Site Access Check](https://siteaccesscheck.com/) — Scan a webpage for WCAG 2.2 accessibility violations by severity free; full per-element reports and weekly monitoring are paid. _Freemium_
 - [PwdFortress Password CSV Converter](https://www.pwdfortress.com/en/tools/password-csv-converter) — Convert password-manager CSV exports between common formats in your browser, flagging reused and weak passwords without uploading the file. _Free_
 - [Screen Test by ToolsOfWeb](https://www.toolsofweb.com/tools/dev/screen-test) — Check screen resolution, PPI and measured refresh rate, with dead-pixel, backlight-bleed and banding patterns plus a copyable verdict report, no signup. _Free_
+- [CSV to Table](https://csvtotable.org/) — Converts CSV text or files into a sortable, searchable table in the browser, with export to HTML, Excel, Markdown and JSON. _Free_
 
 ### Calculator Tools
 
@@ -479,6 +485,12 @@ A community directory of free online tools submitted by their makers — calcula
 - [ExoChat NPS Calculator](https://exo-chat.com/nps-calculator/) — Calculates Net Promoter Score with a confidence interval from pasted scores or counts and checks whether a change between two surveys is real. _Free_
 - [HowHeavy Weight Converter](https://howheavy.org/weight-converter/) — Convert kilograms, pounds, ounces, stone, tons and jin using exact NIST factors, with a one-to-one-hundred kilogram conversion chart included. _Free_
 - [TRAQX Cake Pricing Calculator](https://traqxsoftware.com/cake-pricing-calculator) — Work out a cake's price in pounds from ingredients, time, oven costs, packaging, profit and selling fees. Runs in the browser. _Freemium_
+- [GravCalc](https://gravcalc.com) — Free cubic yard calculator for gravel, concrete, mulch, topsoil and sand, estimating volume, weight, bags and material cost. _Free_
+- [Pay-Per-Lead Calculator](https://aivideoleads.com/tools/lead-economics-calculator/) — Free calculator for home-services contractors to model cost per lead, bad-lead rate, close rate and revenue per lead before buying leads. _Free_
+- [Vedic vs. Western Birth Chart Converter](https://kalimathastrology.com/vedic-vs-western-birth-chart/) — Compares Vedic Lahiri sidereal and Western tropical birth-chart planetary positions side by side from birth date, time and place, without login. _Free_
+- [Calcfluence](https://calcfluence.com) — Free calculators estimating YouTube, Instagram and TikTok creator earnings from published rate ranges, with instant results and no sign-up required. _Free_
+- [Sumbelo](https://sumbelo.es) — Free Spanish calculators for net salary, unemployment, mortgages, taxes, health and everyday costs, with instant results and no sign-up. _Free_
+- [HouseHaven](https://www.gethousehaven.com/) — Free home improvement calculators for roofing, flooring, concrete, paint, landscaping and renovation projects, usable in the browser without signing up. _Free_
 
 ### AI Tools
 
@@ -495,6 +507,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [1sec.tools AI Cost Calculator](https://1sec.tools/tools/ai-cost-calculator) — Estimate prompt tokens and compare API costs across current LLM models in your browser, with editable prices and caching rates. _Free_
 - [AI Watermark Remover](https://sora2watermarkremover.net/) — Remove watermarks, logos and text overlays from videos, images and GIFs with AI; limited free image attempts, video processing needs sign-in and credits. _Freemium_
 - [WorkBuddy Skill Directory](https://workbuddyskill.com/skills/) — Chinese-language directory of thirty-seven WorkBuddy skills with search, scene, source and rating filters, plus installation notes and source links. _Freemium_
+- [AI Hairstyle Changer](https://hairstyleaichanger.com/) — Analyze face shape and preview hairstyles and colors on a selfie; diagnosis is free, try-ons use sign-in credits and paid packs. _Freemium_
 
 ### Writing Tools
 
@@ -533,6 +546,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Schriftensgenerator](https://schriftensgenerator.de/) — Free German Unicode font generator: type text, pick a style, and copy cool fonts for Instagram, TikTok, WhatsApp and Discord. _Free_
 - [OpenMeWhen](https://openmewhen.app/) — Write up to six Open When letters for free and share them in one link without creating an account. _Freemium_
 - [NameForge](https://names.aicrawl.de) — Free full-name generator from real SSA 1880-2025 baby-name data and Census 2020 surnames, by era, style, meaning, origin and letter. _Free_
+- [Bold Text Generator](https://huain12.github.io/bold-text-generator/) — Convert plain text into bold and 25 other Unicode styles, preview them live, then copy and paste anywhere online. _Free_
 
 ### Education Tools
 
@@ -597,6 +611,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Bubble Shooter Arcade](https://bubbleshooter.fans/games/bubble-shooter-arcade/) — Sixty-second bubble-shooter arcade rounds with a dropping board, combos, power-ups and a five-second freeze, playable free without sign-up. _Free_
 - [Turtle Mahjong Solitaire](https://mahjongsolitaire.fun/layouts/turtle) — Play a solvable one-hundred-forty-four-tile Turtle mahjong layout in the browser with undo, hints, shuffle, keyboard controls and nine tile sets. _Free_
 - [Pinball Pop Classic Pinball](https://pinballpop.fun/classic-pinball) — Play classic browser pinball with three balls, lighting red and gold POP bumpers to build a lasting score multiplier. _Free_
+- [Gumivoo (DleCentral)](https://dlecentral.com/play/gumivoo) — Play a daily or practice spatial puzzle: slice a jelly shape into two pieces and slide them into a perfect square, no account. _Free_
+- [GamesHaven](https://www.getgameshaven.com/) — Play three free browser arcade games, a space shooter, mountain climbing game and island adventure, with no download or account required. _Free_
 
 ### PDF Tools
 
@@ -637,6 +653,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [VellumSign](https://apps.newideas.cc/vellum-sign/) — Draw a fountain-pen signature and download a transparent PNG locally in your browser, with a pre-signing PDF checklist included. _Freemium_
 - [StayLocalKit Redact PDF](https://staylocalkit.com/tools/redact-pdf) — Permanently redact sensitive text and regions in PDFs locally in your browser via selective rasterization, with automatic post-export verification and zero uploads. _Free_
 - [PdfWeave](https://pdfweave.aicrawl.de) — Free browser-local PDF tool to merge files, delete, rotate and reorder pages, print results and export pages as PNG or JPEG images. _Free_
+- [PDF Smart Kit](https://pdfsmartkit.org/) — Browser-based suite of 36 PDF tools for organizing, converting, editing and securing files, with no signup, uploads or watermarks. _Free_
+- [LabelPDF](https://labelpdf.app/) — Create millimeter-accurate vector PDF labels, Avery-compatible sheets, 4x6 thermal shipping labels, Excel batch mailers, and Amazon FNSKU barcodes locally with zero login. _Free_
+- [ZeePDF](https://pdf.zeeconvert.com/) — Merge, split, sign, compress and convert PDF files in the browser, or increase a small PDF to a chosen size. _Free_
 
 ### Productivity Tools
 
@@ -694,6 +713,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [WheelYesNo Team Generator](https://wheelyesno.com/team-generator/) — Split a list of names into random teams or groups, with keep-apart pairs, skill balancing and reshuffle in one click. _Free_
 - [WheelYesNo Spin the Wheel](https://wheelyesno.com/spin-the-wheel/) — Add up to 24 entries, set weights, and spin to pick a winner, with elimination rounds and a fairness test. _Free_
 - [DeviceUtils](https://deviceutils.com/) — Free browser suite of hardware diagnostic tools for testing monitors, mice, keyboards, webcams, microphones and speakers, with no login or installation required. _Free_
+- [Handwriting Slant Tool](https://handwritingpersonalitytest.online/tools/slant) — Measure handwriting slant by aligning a guide with a downstroke in your photo, reading the angle in degrees without uploading. _Free_
+- [Nofuzz](https://nofuzztools.com/en) — Free browser tools that merge and sign PDFs, create QR codes, convert images and run quick calculations, with no account needed. _Free_
+- [KI-Lebenslauf ATS-Check](https://ki-lebenslauf.de/ats-check/) — Free German-language resume checker that shows the text and reading order an applicant tracking system extracts from your PDF, without account or subscription. _Free_
+- [GridFix](https://gridfix.site) — Free browser tools for fixing spreadsheet and CSV data, resizing and converting images, and merging, splitting or compressing PDF files. _Free_
 
 ### Travel Tools
 
@@ -720,6 +743,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [LightRef](https://lightref.online/) — Move a light around 3D heads and simple shapes, compare value steps, and export lighting references for drawing as PNGs. _Free_
 - [PrivCAD STL Repair](https://privcad.com/stl-repair/) — Repair non-watertight STL meshes locally in your browser: stitch cracked edges, patch holes, fix normals and download slicer-ready Binary STL. _Free_
 - [Signature Generator Pro](https://huain12.github.io/signature-maker/) — Create a handwritten-style signature online, customize its color and size, then download it as a PNG image. _Free_
+- [Birthday Card Maker](https://huain12.github.io/birthday-card-maker/) — Create personalized birthday and congratulations cards with a name, message and photo, then download or share them for free. _Free_
+- [Holy Memory Christmas Cards](https://holy-memory.com/wishes) — Free browser tool that makes animated Christmas cards with Bible verses, a wax-sealed envelope, and share links, with no signup. _Free_
+- [Virtual Chapel Daily Bible Verse Card Maker](https://virtualchapel.org/tools/daily-bible-verse-card/) — Creates shareable daily Bible verse and morning prayer cards as PNG or printable PDF in story and square formats, without login. _Free_
+- [E-Card Maker](https://huain12.github.io/ecard-maker/) — Create animated greeting cards in your browser from templates for birthdays, weddings, anniversaries and festivals, then download or share them. _Free_
 
 ### SEO Tools
 
@@ -742,6 +769,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Local SEO ROI Calculator](https://ailocalseoexpert.com/free-seo-tools/local-seo-roi-calculator/) — Estimates a local SEO payback month and twelve-month result from your own cost, lead, close rate and customer value figures. _Free_
 - [Krawlup](https://krawlup.com/site-report) — Run a free website report covering page speed, AI crawler access, trust and security checks, with two scans monthly, no signup. _Freemium_
 - [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) — Scores one web page out of 100 across 31 on-page and technical SEO checks, with plain-English fixes and a report link to share. _Free_
+- [Enfect Bulk URL Checker](https://www.enfect.com/url-tools/bulk-checker) — Check HTTP status codes and response times for lists of URLs, find broken links, and export results to CSV without signup. _Free_
 
 ### Social Media Tools
 
@@ -785,6 +813,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [PixApply Schumann Resonance](https://pixapply.com/uygulama/schumann) — Listen to a live 7.83 Hz Schumann resonance tone generated free in your browser. _Free_
 - [PixApply Sleep Sounds](https://pixapply.com/uygulama/sleep-sounds) — Free sleep sounds and white noise played in your browser to help you relax and sleep. _Free_
 - [SoundboardTap](https://soundboardtap.com/) — Play browser-synthesized Web Audio soundboard presets, customize a pad board, and export WAV clips locally without installing anything. _Free_
+- [Fix My Speaker](https://huain12.github.io/fix-my-speaker/) — Play speaker cleaning, water eject, stereo, bass, sweep and tone generator sounds free in your browser, with no sign-up required. _Free_
 
 ### Hindi Tools
 
